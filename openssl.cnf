@@ -1,0 +1,17 @@
+[ req ]
+distinguished_name = datos_dn
+utf8 = yes
+string_mask = utf8only
+
+[ datos_dn ]
+
+[ autoridad ]
+basicConstraints = critical, CA:true, pathlen:0
+keyUsage = critical, keyCertSign, cRLSign
+subjectKeyIdentifier = hash
+
+[ usuario ]
+basicConstraints = critical, CA:false
+keyUsage = critical, digitalSignature
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always

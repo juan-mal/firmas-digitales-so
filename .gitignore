@@ -1,0 +1,13 @@
+/config.local.php
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.zip
+*.log
+.env
+/.pruebas/
+.DS_Store
+Thumbs.db
